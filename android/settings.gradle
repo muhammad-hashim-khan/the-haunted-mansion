@@ -1,0 +1,10 @@
+include ':app'
+def capAndroidDir = new File(rootDir, '../node_modules/@capacitor/android/capacitor')
+if (capAndroidDir.exists()) {
+    include ':capacitor-android'
+    project(':capacitor-android').projectDir = capAndroidDir
+}
+def cordovaPluginsFile = new File(rootDir, 'capacitor.settings.gradle')
+if (cordovaPluginsFile.exists()) {
+    apply from: 'capacitor.settings.gradle'
+}

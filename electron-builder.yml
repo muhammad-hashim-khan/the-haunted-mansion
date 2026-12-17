@@ -1,0 +1,33 @@
+appId: com.hauntedmansion.game
+productName: The Haunted Mansion
+copyright: Copyright © 2026 Blackwood Estate Project
+directories:
+  output: release-win
+  buildResources: build
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+asar: true
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  icon: build/icon.ico
+  artifactName: TheHauntedMansion-Setup-${version}-${arch}.${ext}
+  requestedExecutionLevel: asInvoker
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: The Haunted Mansion
+  uninstallDisplayName: The Haunted Mansion
+portable:
+  artifactName: TheHauntedMansion-Portable-${version}-${arch}.exe

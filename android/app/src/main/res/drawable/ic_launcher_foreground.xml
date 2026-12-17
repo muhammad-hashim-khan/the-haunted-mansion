@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Gothic Manor Crest & Lantern -->
+    <path
+        android:fillColor="#1A1510"
+        android:strokeColor="#C99D5C"
+        android:strokeWidth="2.5"
+        android:pathData="M54,22 L76,40 L76,78 L32,78 L32,40 Z" />
+    <path
+        android:fillColor="#C99D5C"
+        android:pathData="M54,32 C58,38 61,44 61,52 C61,57 58,61 54,61 C50,61 47,57 47,52 C47,44 50,38 54,32 Z" />
+    <path
+        android:fillColor="#FCE9B8"
+        android:pathData="M54,39 C56.5,43 58,47 58,52 C58,54.8 56.2,57 54,57 C51.8,57 50,54.8 50,52 C50,47 51.5,43 54,39 Z" />
+    <path
+        android:strokeColor="#9C7842"
+        android:strokeWidth="2"
+        android:pathData="M42,66 L66,66 M44,72 L64,72" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "The Haunted Mansion",
+  "description": "A 3D first-person survival horror game set inside an abandoned scientist's mansion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
